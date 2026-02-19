@@ -1,0 +1,119 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  background-color: antiquewhite;
+}
+
+.title-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+}
+
+.main-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.title-para {
+  font-size: 1rem;
+  font-weight: normal;
+  margin: 6px 0;
+}
+
+.income-container {
+  width: 50%;
+  background-color: beige;
+  border-radius: 12px;
+  box-shadow: 24px 24px 24px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin: 0;
+}
+
+.income-title-container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: start;
+  gap: 8px;
+}
+
+.green-dot {
+  width: 8px;
+  height: 8px;
+  background-color: green;
+  border-radius: 100%;
+}
+
+.income-title {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.income-subtitles {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.income-table {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.cancel-button {
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  background-color: red;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: white;
+}
+
+.income-content {
+  display: flex;
+  align-items: center;
+  gap:8px;
+  margin: -8px;
+}
+
+.income-salary{
+    width: 60%;
+    margin: 0;
+}
+
+.income-amount {
+  width: 18%;
+}
+
+.cancel {
+    width: 36px;
+    height: 38px;
+    background-color: pink;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+
+button{
+    width: 25%;
+    padding: 12px;
+    margin-top: 12px;
+    border: 2px dashed rgb(211, 200, 200);
+    background-color: transparent;
+}
+

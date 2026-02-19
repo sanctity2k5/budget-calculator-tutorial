@@ -1,14 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>HTML 5 Boilerplate</title>
+    <title>Budget Calculator Tutorial</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Hello World!</h1>
+
+    <!-- This is where we did the title for the project -->
+    <div class="title-container">
+        <h1 class="main-title">Budget Calculator Tutorial</h1>
+        <p class="title-para">Track your income and expenses to see where you stand</p>
+    </div>
+
+    <!-- This is the section for Income -->
+    <section class="income-container">
+        <!-- This is the income title and subtitle -->
+        <div class="income-title-container">
+            <div class="green-dot"></div>
+            <h1 class="income-title">Income</h1>
+        </div>
+        <div class="income-subtitles">
+            <p class="income-desc">Description</p>
+            <span class="income-amount">Amount ($)</span>
+        </div>
+
+        <!-- This is the table for the income sources -->
+
+        <div class="income-table">
+            <div class="income-content">
+                <h2 class="income-salary">Salary</h2>
+                <h2 class="income-amount">3000</h2>
+                <span class="cancel">x</span>
+            </div>
+
+            <!-- This is the income content -->
+            <div class="income-content">
+                <h2 class="income-salary">Freelance</h2>
+                <h2 class="income-amount">500</h2>
+                <span class="cancel">x</span>
+            </div>
+
+            <button>+ Add income Source</button>
+        </div>
+        </div>
+
+    </section>
     <script src="index.js"></script>
 </body>
+
 </html>
